@@ -1,16 +1,16 @@
 {
   "pos": {
-    "num": 4,
-    "version": "1.3",
-    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/BellaMode-1.3.apk",
-    "sha256": "2bd910864af96ea3bbc86e48cf6867e7da4eaddc6f5ff5741af13d13d4d1c417",
-    "novedades": "Primera versión con actualizaciones automáticas."
+    "num": 5,
+    "version": "1.4",
+    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/BellaMode-1.4.apk",
+    "sha256": "af0cb791fc0091096e75993dbcf238a384e1dc84c1c4c69ed449c71b8ddd4668",
+    "novedades": "Activación más simple: primero el código, y tus datos ya vienen listos."
   },
   "control": {
-    "num": 3,
-    "version": "1.2",
-    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Control-1.2.apk",
-    "sha256": "b19c421b3c1c91938a8c41c5d50f62ce2c6ed9164d1fca2e24f6e2e475968340",
-    "novedades": "Entra con un enlace a tu correo, sin claves ni códigos."
+    "num": 4,
+    "version": "1.3",
+    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Control-1.3.apk",
+    "sha256": "ae30158f453446d594e5028b04dcd6eef80950567d9e794fcb271a0587ec9286",
+    "novedades": "Cada solicitud muestra RUT, correo, WhatsApp y rubro. El código también se puede enviar por correo."
   }
 }
