@@ -7,10 +7,10 @@
     "novedades": "Primera versión con actualizaciones automáticas."
   },
   "control": {
-    "num": 2,
-    "version": "1.1",
-    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Control-1.1.apk",
-    "sha256": "86f82909a05bbfd241f4ef28a192ad04ab780685fb9720dad4e0eda238ce7936",
-    "novedades": "Primera versión con actualizaciones automáticas."
+    "num": 3,
+    "version": "1.2",
+    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Control-1.2.apk",
+    "sha256": "b19c421b3c1c91938a8c41c5d50f62ce2c6ed9164d1fca2e24f6e2e475968340",
+    "novedades": "Entra con un enlace a tu correo, sin claves ni códigos."
   }
 }
