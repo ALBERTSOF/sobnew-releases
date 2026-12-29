@@ -1,10 +1,10 @@
 {
   "pos": {
-    "num": 10,
-    "version": "1.9",
-    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Ventas-1.9.apk",
-    "sha256": "9632a94f093387dbb9c1143b8dbbe2b24defe886b88a5bee650a8e5c76156992",
-    "novedades": "Evaluación de 1 a 5 estrellas para lo que compras, Caja Vecina como forma de pago, aviso antes de salir sin guardar y varias correcciones."
+    "num": 11,
+    "version": "2.0",
+    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Ventas-2.0.apk",
+    "sha256": "908e29c520645ffe82b07fd04e85e1c0f93df502df5af6831a98ee6263755a5a",
+    "novedades": "Aviso corto cuando se está acabando un producto: a quién se lo compraste y si conviene repetir, según tus estrellas."
   },
   "control": {
     "num": 6,
