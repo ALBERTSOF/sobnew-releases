@@ -1,10 +1,10 @@
 {
   "pos": {
-    "num": 6,
-    "version": "1.5",
-    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/BellaMode-1.5.apk",
-    "sha256": "b61db5271d143a91f89374db432b588b485ee266269b22e67d7809bec987c700",
-    "novedades": "Nueva pantalla para vender: productos con foto por categoría, cantidad, precio y descuento."
+    "num": 7,
+    "version": "1.6",
+    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/BellaMode-1.6.apk",
+    "sha256": "28dee124cd38bd08c75b7c3571cd98a77e5ce40ee9ca688bb63313879ace9245",
+    "novedades": "Gastos fijos, flete en las compras, registro contable con tu utilidad, ventas de otros días y entrada con huella o rostro."
   },
   "control": {
     "num": 4,
