@@ -1,10 +1,10 @@
 {
   "pos": {
-    "num": 8,
-    "version": "1.7",
-    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Ventas-1.7.apk",
-    "sha256": "260070cbe6bbe31937879ad9175450a495669ac4b22c9b13d111113e87c53870",
-    "novedades": "Nueva marca Sobnew, Configuración completa, color a elección y adaptada a tablet."
+    "num": 9,
+    "version": "1.8",
+    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Ventas-1.8.apk",
+    "sha256": "7324e74c705414a9d90c7bcc36de7c634f2e26f8a32a151afa42d28ff118bc0c",
+    "novedades": "El costo real de cada producto ahora incluye los gastos fijos y se actualiza solo."
   },
   "control": {
     "num": 5,
