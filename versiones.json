@@ -1,16 +1,16 @@
 {
   "pos": {
-    "num": 7,
-    "version": "1.6",
-    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/BellaMode-1.6.apk",
-    "sha256": "28dee124cd38bd08c75b7c3571cd98a77e5ce40ee9ca688bb63313879ace9245",
-    "novedades": "Gastos fijos, flete en las compras, registro contable con tu utilidad, ventas de otros días y entrada con huella o rostro."
+    "num": 8,
+    "version": "1.7",
+    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Ventas-1.7.apk",
+    "sha256": "260070cbe6bbe31937879ad9175450a495669ac4b22c9b13d111113e87c53870",
+    "novedades": "Nueva marca Sobnew, Configuración completa, color a elección y adaptada a tablet."
   },
   "control": {
-    "num": 4,
-    "version": "1.3",
-    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Control-1.3.apk",
-    "sha256": "ae30158f453446d594e5028b04dcd6eef80950567d9e794fcb271a0587ec9286",
-    "novedades": "Cada solicitud muestra RUT, correo, WhatsApp y rubro. El código también se puede enviar por correo."
+    "num": 5,
+    "version": "1.4",
+    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Control-1.4.apk",
+    "sha256": "39cbae93b7b6f0ecc2015ac24031601872ead0b5b17182b6bb39ece0d9616847",
+    "novedades": "Nueva marca Sobnew y adaptada a tablet."
   }
 }
