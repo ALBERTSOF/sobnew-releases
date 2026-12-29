@@ -1,10 +1,10 @@
 {
   "pos": {
-    "num": 12,
-    "version": "2.1",
-    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Ventas-2.1.apk",
-    "sha256": "cff0ec96b709d2ef7f2e51fa7a6632f71b99d384c72a510c2d721ec23e2884bd",
-    "novedades": "Resumen por día, semana, mes y año. Toca una categoría para ver qué productos se vendieron y cuántos."
+    "num": 13,
+    "version": "2.2",
+    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Ventas-2.2.apk",
+    "sha256": "1bed5a47024b859cb45d7997ae13c8f3f5c99b9b3bd1a63b0e00d10c1c2fac8f",
+    "novedades": "Elige el día, la semana, el mes o el año directo en un calendario, y mira el ranking de los productos más y menos vendidos."
   },
   "control": {
     "num": 6,
