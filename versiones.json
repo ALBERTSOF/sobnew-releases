@@ -1,10 +1,10 @@
 {
   "pos": {
-    "num": 11,
-    "version": "2.0",
-    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Ventas-2.0.apk",
-    "sha256": "908e29c520645ffe82b07fd04e85e1c0f93df502df5af6831a98ee6263755a5a",
-    "novedades": "Aviso corto cuando se está acabando un producto: a quién se lo compraste y si conviene repetir, según tus estrellas."
+    "num": 12,
+    "version": "2.1",
+    "url": "https://raw.githubusercontent.com/ALBERTSOF/sobnew-releases/main/apk/Sobnew-Ventas-2.1.apk",
+    "sha256": "cff0ec96b709d2ef7f2e51fa7a6632f71b99d384c72a510c2d721ec23e2884bd",
+    "novedades": "Resumen por día, semana, mes y año. Toca una categoría para ver qué productos se vendieron y cuántos."
   },
   "control": {
     "num": 6,
